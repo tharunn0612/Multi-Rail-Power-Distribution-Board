@@ -1,0 +1,33 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "30481747-cf7b-455b-a987-1bbce2452233")
+	(paper "A4")
+	(title_block
+		(title "48V TO 5V BUCK CONVERTER - 1A")
+		(date "2026-12-12")
+		(rev "1.0")
+	)
+	(lib_symbols)
+	(text "RAIL 4 - 48 V TO 5 V BUCK CONVERTER\n\nINPUT\n48 V DC nominal\n60 V DC maximum\n\nBUCK CONVERSION STAGE\nController selection: Under review\nSynchronous buck converter\nPower-stage design: Pending engineering validation\n\nOUTPUT\n5 V DC\n1 A maximum\nRated output power: 5 W\n\nDESIGN REVIEW REQUIRED\nVerify controller selection, input voltage rating,\npower-stage design, component ratings, thermal\nperformance and protection before fabrication\nor operation.\n\nSTATUS\nConceptual design documentation only.\nCircuit implementation and engineering validation pending."
+		(exclude_from_sim no)
+		(at 50.8 93.218 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2e2c25df-01ec-4bd7-a7e5-04d85d577ac8")
+	)
+	(text "REGULATOR IC SELECTION: UNDER REVIEW\n\nManufacturer preference: Texas Instruments\nTopology: High-voltage buck converter\nInput: 48V nominal, 60V maximum\nOutput: 5V\nOutput current requirement: 1A\n\nIC must support the full input range\nwith adequate current and thermal margin.\n\nFinal IC selection requires validation."
+		(exclude_from_sim no)
+		(at 40.386 34.798 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "39c2e93b-15d8-4d35-abf1-0d9e20d5fd25")
+	)
+)

@@ -1,0 +1,33 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c0b721ea-0c09-46a8-94a5-592f3277f32c")
+	(paper "A4")
+	(title_block
+		(title "48V TO 24V BUCK CONVERTER")
+		(date "2026-12-12")
+		(rev "1.0")
+	)
+	(lib_symbols)
+	(text "RAIL 3 - 48 V TO 24 V BUCK CONVERTER\n\nINPUT\n48 V DC nominal\n60 V DC maximum\n\nBUCK CONVERSION STAGE\nController selection: Under review\nSynchronous buck converter\nPower-stage design: Pending engineering validation\n\nOUTPUT\n24 V DC\n0.82 A maximum\nRated output power: 19.68 W\n\nDESIGN REVIEW REQUIRED\nVerify controller selection, input voltage rating,\npower-stage design, component ratings, thermal\nperformance and protection before fabrication\nor operation.\n\nSTATUS\nConceptual design documentation only.\nCircuit implementation and engineering validation pending."
+		(exclude_from_sim no)
+		(at 49.022 86.614 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7e5e2a26-d9dd-4718-9985-7163ce40d0ce")
+	)
+	(text "REGULATOR IC CANDIDATE: LM5164\n\nManufacturer: Texas Instruments\nTopology: Synchronous Buck Converter\nInput: 48V nominal, 60V maximum\nOutput: 24V\nOutput current requirement: 0.82A\n\nMaximum IC output current: 1A\nThermal and operating margin require validation.\nFinal selection subject to engineering review.\nReference: TI LM5164 Datasheet"
+		(exclude_from_sim no)
+		(at 40.386 36.322 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a681d35f-03f6-4157-a6dd-46340f68b692")
+	)
+)

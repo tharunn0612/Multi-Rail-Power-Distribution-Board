@@ -1,0 +1,33 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7ad086da-b3a7-439b-883e-f9a5b30f5031")
+	(paper "A4")
+	(title_block
+		(title "48V TO 12V BUCK CONVERTER")
+		(date "2026-12-12")
+		(rev "1.0")
+	)
+	(lib_symbols)
+	(text "RAIL 2 - 48 V TO 12 V BUCK CONVERTER\n\nINPUT\n48 V DC nominal\n60 V DC maximum\n\nBUCK CONVERSION STAGE\nController selection: Under review\nSynchronous buck converter\nPower-stage design: Pending engineering validation\n\nOUTPUT\n12 V DC\n4 A maximum\nRated output power: 48 W\n\nDESIGN REVIEW REQUIRED\nVerify controller selection, input voltage rating,\npower-stage design, component ratings, thermal\nperformance and protection before fabrication\nor operation.\n\nSTATUS\nConceptual design documentation only.\nCircuit implementation and engineering validation pending."
+		(exclude_from_sim no)
+		(at 45.974 93.218 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3b1fa9e9-9564-46d3-97a8-1f025a74b8f1")
+	)
+	(text "REGULATOR IC CANDIDATE: LM5146\n\nManufacturer: Texas Instruments\nTopology: Synchronous Buck Controller\nInput: 48V nominal, 60V maximum\nOutput: 12V\nOutput current requirement: 4A\n\nExternal power stage required.\nFinal selection subject to engineering review.\nReference: TI LM5146 Datasheet"
+		(exclude_from_sim no)
+		(at 42.164 34.798 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9e8a7e2b-bf49-4ecc-800d-680045519fbb")
+	)
+)
